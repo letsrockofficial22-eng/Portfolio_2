@@ -1,6 +1,7 @@
 import { AnimatePresence, motion, useMotionValue, useSpring, useScroll, useTransform } from 'framer-motion'
 import { ArrowUpRight, Github, Instagram, MoveUpRight } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 
 const skills = [
   {
@@ -486,6 +487,7 @@ function App() {
       <Portfolio />
       <Manifesto />
       <Footer />
+      <SpeedInsights />
     </main>
   )
 }
