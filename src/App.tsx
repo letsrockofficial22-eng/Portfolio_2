@@ -1,6 +1,7 @@
 import { AnimatePresence, motion, useMotionValue, useSpring, useScroll, useTransform } from 'framer-motion'
 import { ArrowUpRight, Github, Instagram, MoveUpRight } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 
 const skills = [
   {
@@ -486,6 +487,7 @@ function App() {
       <Portfolio />
       <Manifesto />
       <Footer />
+      <Analytics />
     </main>
   )
 }
